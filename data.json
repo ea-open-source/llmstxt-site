@@ -970,5 +970,14 @@
         "website": "https://handbook.exemplar.dev",
         "llms-full-txt": "https://handbook.exemplar.dev/llms-full.txt",
         "llms-txt": "https://handbook.exemplar.dev/llms.txt"
+    },
+
+    {
+        "product": "AI Yellow Pages",
+        "website": "https://llmspages.com/",
+        "llms-txt": "https://llmspages.com/llms.txt",
+        "llms-txt-tokens": "",
+        "llms-full-txt": "",
+        "llms-full-txt-tokens": null
     }
 ]
